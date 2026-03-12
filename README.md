@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Sirivalli 👋
 
-<!--
-**sirivallikolisetti/sirivallikolisetti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student  
+📍 Visakhapatnam, India  
 
-Here are some ideas to get you started:
+## Skills
+- C
+- C++
+- Java
+- Python
+- Data Structures and Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- EchoVerse – AI Text-to-Speech Application
+
+## Connect with me
+LinkedIn: https://www.linkedin.com/in/sirivalli-kolisetti-8a0443330
